@@ -1,0 +1,26 @@
+/* ===== PALETTE DEL BLOG (3 colori, diversa dalla landing page) ===== */
+:root {
+    --primary: #F4F6F2;     /* bianco salvia: sfondo */
+    --secondary: #2F4B3A;   /* verde scuro: testo */
+    --accent: #C9973B;      /* ocra: titoli e link */
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--secondary);
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+}
+
+h1, h2 {
+    color: var(--accent);
+    font-family: 'Palatino Linotype', Palatino, serif;
+}
+
+a {
+    color: var(--accent);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
